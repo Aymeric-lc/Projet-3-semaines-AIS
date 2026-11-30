@@ -45,11 +45,11 @@ Les deux dépassements concernent les tickets de priorité la plus élevée (hau
 
 Avant traitement (tous les tickets en cours) :
 
-![Liste des tickets avant traitement](captures/5ticketglpi.png)
+![Liste des tickets avant traitement](../03_Tickets_N1/captures/5ticketglpi.png)
 
 Après traitement (résolus et escaladés) :
 
-![Liste des tickets après traitement](captures/5ticketglpiapres.png)
+![Liste des tickets après traitement](../03_Tickets_N1/captures/5ticketglpiapres.png)
 
 ### Statut SLA par ticket
 
