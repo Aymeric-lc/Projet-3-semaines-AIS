@@ -1,6 +1,6 @@
 # J14 - Mesure des SLA (semaine 2)
 
-**Auteur :** ASLAM Zishan
+**Auteur :** GROUPE
 **Date :** 30/11/2026
 **Projet :** Support N1/N2 et virtualisation - semaine 2 (GLPI)
 
