@@ -10,12 +10,11 @@ Les SLA pédagogiques définis lors de la mise en place du centre de services, p
 
 | Priorité | TTO (prise en charge) | TTR (résolution) |
 |----------|-----------------------|------------------|
-| P1 critique | [à compléter] | [à compléter] |
-| P2 haute | [à compléter] | [à compléter] |
-| P3 moyenne | [à compléter] | [à compléter] |
-| P4 basse | [à compléter] | [à compléter] |
+| P1 critique | 15 minutes |4 heures |
+| P2 haute | 30 minutes| 8 heures |
+| P3 moyenne | 2 heures| 2 jours |
+| P4 basse | 1 jour | [ 5 jours|
 
-> À remplir avec les valeurs exactes paramétrées dans GLPI (Configuration > Niveaux de services).
 
 ## 2. Principe de la mesure
 
