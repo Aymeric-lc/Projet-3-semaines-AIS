@@ -1,6 +1,6 @@
 # Rapport de semaine 2 - GLPI et centre de services
 
-**Auteur :** GROUPE
+**Auteur :** ASLAM Zishan
 **Date :** 30/11/2026
 **Projet :** Support N1/N2 et virtualisation (21 jours)
 **Environnement :** lab.local (Proxmox) - SRV-AD 192.168.56.10, PC-CLIENT 192.168.56.20, Ubuntu 192.168.56.30, GLPI 192.168.56.40
@@ -53,21 +53,30 @@ Traitement d'une file de 5 demandes variées de bout en bout : qualification, pr
 | 12 | Site web nginx inaccessible | Basse | Escaladé N2 puis résolu | Résolu |
 | 10 | Imprimante non détectée | Moyenne | Escaladé N2 | En cours |
 
+Le détail complet des tickets (suivis, solutions, historique horodaté) est dans `03_Tickets_N1/`, avec les exports CSV.
+
 ### Mesure des SLA
 
-Comparaison entre l'échéance TTR (délai de résolution défini par le SLA) et la date réelle de résolution.
+Rappel des SLA définis au J11 (calendrier 24h/24, 7j/7) :
+
+| Priorité | TTO (prise en charge) | TTR (résolution) |
+|----------|-----------------------|------------------|
+| P1 critique | 15 minutes | 4 heures |
+| P2 haute | 30 minutes | 8 heures |
+| P3 moyenne | 2 heures | 2 jours |
+| P4 basse | 1 jour | 5 jours |
+
+Résultat de la simulation :
 
 | ID | Priorité | Échéance TTR | Résolu le | SLA TTR |
 |----|----------|--------------|-----------|---------|
-| 14 | Haute | 28/11 | 30/11 | Dépassé |
-| 13 | Basse | 02/12 | 30/11 | Respecté |
-| 11 | Moyenne | 29/11 | 30/11 | Dépassé |
-| 12 | Basse | 02/12 | 30/11 | Respecté |
-| 10 | Moyenne | - | escaladé, en cours | Non applicable |
+| 14 | Haute (P2) | 28/11 | 30/11 | Dépassé |
+| 13 | Basse (P4) | 02/12 | 30/11 | Respecté |
+| 11 | Moyenne (P3) | 29/11 | 30/11 | Dépassé |
+| 12 | Basse (P4) | 02/12 | 30/11 | Respecté |
+| 10 | Moyenne (P3) | - | escaladé, en cours | Non applicable |
 
-**Synthèse SLA :** 2 respectés / 2 dépassés sur les 4 tickets résolus.
-
-Les deux dépassements concernent les tickets de priorité haute et moyenne, dont les délais TTR étaient plus courts (échéances des 28 et 29/11) et sont arrivés à terme pendant le week-end, avant la reprise du traitement le 30/11.
+**Synthèse SLA : 2 respectés / 2 dépassés** sur les 4 tickets résolus. Les deux dépassements concernent les priorités les plus élevées (haute et moyenne), dont les délais TTR étaient les plus courts et sont arrivés à terme pendant le week-end, avant la reprise du traitement le 30/11. Le détail et les preuves SLA sont dans `04_SLA/`.
 
 ## 4. Difficultés rencontrées
 
@@ -81,15 +90,34 @@ Les deux dépassements concernent les tickets de priorité haute et moyenne, don
 - Le centre de services ne se juge pas au volume de tickets fermés, mais à la traçabilité : suivis horodatés, solution documentée, escalade justifiée.
 - L'escalade n'est pas un échec : c'est passer la main au bon moment avec un dossier complet.
 
-## 6. Livrables de la semaine
+## 6. Snapshots de fin de semaine 2
+
+Un snapshot `S2-VALIDE` a été pris le 30/11/2026 sur les quatre VMs, pour figer l'état validé de fin de semaine 2 et servir de point de restauration avant la semaine 3.
+
+| VM | ID | Snapshot |
+|----|----|----------|
+| GLPI-SRV | 205 | S2-VALIDE |
+| PC-CLIENT | 206 | S2-VALIDE |
+| SRV-AD | 207 | S2-VALIDE |
+| UBUNTU-SRV | 208 | S2-VALIDE |
+
+![Snapshot GLPI-SRV](Captures/snap1.png)
+
+![Snapshot PC-CLIENT](Captures/snap2.png)
+
+![Snapshot SRV-AD](Captures/snap3.png)
+
+![Snapshot UBUNTU-SRV](Captures/snap4.png)
+
+## 7. Livrables de la semaine
 
 ```
 S2-GLPI/
 ├── 01_Installation_GLPI
 ├── 02_Exports_inventaire
-├── 03_Tickets_N1        (fiches J12, J13, J14 + captures)
-├── 04_SLA               (mesure des SLA, export tickets)
+├── 03_Tickets_N1         (fiches J12, J13, J14 + exports CSV + captures)
+├── 04_SLA                (mesure des SLA + captures)
 ├── 05_Base_Connaissances (2 articles KB + preuve de publication)
-└── 06_Rapport_S2        (ce rapport)
+└── 06_Rapport_S2         (ce rapport + captures snapshots)
 ```
 Aucun mot de passe ni jeton ne figure dans les livrables.
