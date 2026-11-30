@@ -12,7 +12,6 @@ Comparer les **snapshots**, **clones complets**, **clones liés** et **exports O
 | **Espace / temps** | Économe au départ ; peut grossir. | Plus d’espace et souvent plus de temps. | Moins d’espace ; souvent plus rapide. | Potentiellement volumineux ; export/import parfois longs. |
 | **Atout** | Retour arrière rapide. | Isolement et autonomie. | Économie de stockage. | Portabilité. |
 | **Limite majeure** | N’est pas une sauvegarde indépendante. | Risque de nom/IP dupliqués si clone connecté sans préparation. | Dépendance de l’image de base et du stockage compatible. | Compatibilité parfois imparfaite ; n’est pas un remplacement de sauvegardes. |
-| **Usage dans le J15** | H3 : snapshot du clone avant modification. | **H2 : méthode préconisée.** | À étudier si compatible, non nécessaire. | Étudié en H1, sans export requis. |
 
 ## 3. Choix justifié pour notre laboratoire
 
