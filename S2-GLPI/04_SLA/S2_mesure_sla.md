@@ -13,7 +13,7 @@ Les SLA pédagogiques définis lors de la mise en place du centre de services, p
 | P1 critique | 15 minutes |4 heures |
 | P2 haute | 30 minutes| 8 heures |
 | P3 moyenne | 2 heures| 2 jours |
-| P4 basse | 1 jour | [ 5 jours|
+| P4 basse | 1 jour | 5 jours|
 
 
 ## 2. Principe de la mesure
