@@ -21,3 +21,12 @@ Comparer les **snapshots**, **clones complets**, **clones liés** et **exports O
 **H3 — Snapshot :** sur le **clone uniquement**, créer un instantané avant une modification de test réversible. Restaurer l’instantané puis vérifier le fonctionnement des services.
 
 Cette combinaison associe **indépendance du clone** et **rapidité du retour arrière**. Elle ne remplace pas une sauvegarde indépendante.
+
+## 4. Précautions indispensables
+
+1. Ne pas connecter le clone au réseau partagé avec la même IP (`192.168.56.30`) ou le même nom d’hôte que sa source.
+2. Vérifier l’**ID de VM**, l’**adresse MAC**, le **hostname**, et l’**adresse IP** avant toute connexion au réseau du laboratoire.
+3. Laisser la carte réseau du clone déconnectée lors du premier démarrage, ou utiliser un réseau virtuel de test dédié.
+4. Vérifier l’espace de stockage, les fonctionnalités disponibles et les droits Proxmox ; demander l’accord du responsable du laboratoire collectif.
+5. Ne pas toucher à **SRV-AD** ni **GLPI-SRV** pour cette démonstration ; n’effectuer les modifications que sur le clone.
+6. Ne pas confondre snapshot, export OVA et sauvegarde ; une sauvegarde indépendante repose sur une solution dédiée (par exemple `vzdump` ou Proxmox Backup Server).
