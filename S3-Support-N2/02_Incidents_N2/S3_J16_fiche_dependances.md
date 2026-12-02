@@ -1,9 +1,9 @@
 # J16 H1 - Cartographie des dépendances de services
 
-**Rédaction :** Travail de groupe (Bachelor AIS)
-**Date :** 02/12/2026
-**Semaine :** S3 - Support N2 et projet intégrateur
-**Environnement :** lab.local (Proxmox) - réseau 192.168.56.0/24
+**Rédaction :** Travail de groupe (Bachelor AIS)  
+**Date :** 02/12/2026  
+**Semaine :** S3 - Support N2 et projet intégrateur  
+**Environnement :** lab.local (Proxmox) - réseau 192.168.56.0/24  
 
 ## Objectif
 
