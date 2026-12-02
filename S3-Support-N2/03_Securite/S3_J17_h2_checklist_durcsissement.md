@@ -9,9 +9,9 @@
 
 Auditer et renforcer le durcissement des machines sur trois axes : mises à jour, pare-feu et comptes à privilèges. Les écarts sont corrigés quand c'est possible, ou justifiés.
 
-## Checklist par machine
+---
 
-### SRV-AD (Windows Server, .10)
+## SRV-AD (Windows Server, .10)
 
 | Axe | Constat | État |
 |-----|---------|------|
@@ -19,9 +19,21 @@ Auditer et renforcer le durcissement des machines sur trois axes : mises à jour
 | Pare-feu | Profils Domain, Private, Public tous activés | Conforme |
 | Comptes à privilèges | Admins du domaine = `Administrateur` uniquement | Conforme |
 
-Outils : `Get-HotFix`, `Get-NetFirewallProfile`, `Get-ADGroupMember "Admins du domaine"`.
+Derniers correctifs installés :
 
-### UBUNTU-SRV (Ubuntu, .30)
+![Mises à jour Windows](captures/j17_h2_update_win.png)
+
+Profils de pare-feu actifs :
+
+![Pare-feu Windows](captures/j17_h2_firewall.png)
+
+Membres des Admins du domaine :
+
+![Admins du domaine](captures/j17_h2_groupe.png)
+
+---
+
+## UBUNTU-SRV (Ubuntu, .30)
 
 | Axe | Constat | État |
 |-----|---------|------|
@@ -30,7 +42,9 @@ Outils : `Get-HotFix`, `Get-NetFirewallProfile`, `Get-ADGroupMember "Admins du d
 | Ports en écoute | 22 (SSH), 80 (HTTP) exposés ; 62354 (agent GLPI) et 53 (résolveur) en local | Conforme |
 | Comptes à privilèges | Groupe sudo : `adminlab`, `technicien` | À vérifier (technicien) |
 
-Outils : `apt list --upgradable`, `ufw status`, `ss -lntp`, `getent group sudo`.
+Avant correction : pare-feu inactif et ports en écoute.
+
+![ufw inactif et ports](captures/j17_h2_ufw_before.png)
 
 Correction appliquée :
 ```bash
@@ -39,7 +53,19 @@ sudo ufw allow 80/tcp
 sudo ufw enable
 ```
 
-### GLPI-SRV (Debian, .40)
+Après correction : pare-feu actif, seuls 22 et 80 autorisés.
+
+![ufw actif](captures/j17_h2_ufw_after.png)
+
+Mises à jour (écart réseau isolé) et membres du groupe sudo :
+
+![apt échec réseau isolé](captures/j17_h2_update_linux.png)
+
+![Groupe sudo](captures/j17_h2_grpsudo.png)
+
+---
+
+## GLPI-SRV (Debian, .40)
 
 | Axe | Constat | État |
 |-----|---------|------|
@@ -48,7 +74,13 @@ sudo ufw enable
 | Ports en écoute | 22 (SSH), 80 (HTTP) exposés ; MariaDB sur 127.0.0.1:3306 (local uniquement) | Conforme |
 | Comptes à privilèges | Groupe sudo : `adminlab` uniquement | Conforme |
 
-Outils : `apt update`, `ufw status`, `ss -lntp`, `getent group sudo`.
+Paquets à jour :
+
+![GLPI-SRV à jour](captures/j17_glpi_update.png)
+
+Ports en écoute : MariaDB bien en localhost (127.0.0.1:3306), non exposée.
+
+![Ports GLPI-SRV](captures/j17_h2_glpi_ss_port_before.png)
 
 Correction appliquée :
 ```bash
@@ -57,6 +89,16 @@ sudo ufw allow 22/tcp
 sudo ufw allow 80/tcp
 sudo ufw enable
 ```
+
+Après correction : pare-feu actif, 22/80 seulement.
+
+![ufw actif GLPI-SRV](captures/j17_h2_ufw_glpi.png)
+
+Membres du groupe sudo :
+
+![Groupe sudo GLPI-SRV](captures/j17_h2_sudo_grp_glpi.png)
+
+---
 
 ## Exceptions justifiées
 
@@ -71,9 +113,3 @@ sudo ufw enable
 - Linux : les deux serveurs n'avaient pas de pare-feu actif ; `ufw` a été installé/activé en n'autorisant que les ports utiles (22, 80). Les bases de données et services internes restent en local.
 - Principe du moindre privilège respecté : listes d'administrateurs courtes, un seul point à vérifier (sudo `technicien`).
 - Seul écart non corrigeable : les mises à jour d'UBUNTU-SRV, justifiées par l'isolement réseau du lab.
-
-## Preuves (captures)
-
-- SRV-AD : `j17_h2_update_win.png`, `j17_h2_firewall.png`, `j17_h2_groupe.png`
-- UBUNTU-SRV : `j17_h2_update_linux.png`, `j17_h2_ufw_before.png`, `j17_h2_ufw_after.png`, `j17_h2_grpsudo.png`
-- GLPI-SRV : `j17_glpi_update.png`, `j17_h2_glpi_ss_port_before.png`, `j17_h2_ufw_glpi.png`, `j17_h2_sudo_grp_glpi.png`
