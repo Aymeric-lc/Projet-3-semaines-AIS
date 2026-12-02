@@ -1,9 +1,9 @@
 # J17 H1 - Sécurisation : GPO de verrouillage de session et mot de passe
 
-**Rédaction :** ASLAM Zishan - travail de groupe (Bachelor AIS)
-**Date :** 02/12/2026
-**Semaine :** S3 - Support N2 et projet intégrateur
-**Environnement :** lab.local (Proxmox) - SRV-AD 192.168.56.10, PC-CLIENT 192.168.56.20
+**Rédaction :** Travail de groupe (Bachelor AIS)  
+**Date :** 02/12/2026  
+**Semaine :** S3 - Support N2 et projet intégrateur  
+**Environnement :** lab.local (Proxmox) - SRV-AD 192.168.56.10, PC-CLIENT 192.168.56.20  
 
 ## Objectif
 
