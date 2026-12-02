@@ -1,9 +1,9 @@
 # J17 H2 - Checklist de durcissement
 
-**Rédaction :** ASLAM Zishan - travail de groupe (Bachelor AIS)
-**Date :** 02/12/2026
-**Semaine :** S3 - Support N2 et projet intégrateur
-**Environnement :** lab.local (Proxmox) - SRV-AD .10, PC-CLIENT .20, UBUNTU-SRV .30, GLPI-SRV .40
+**Rédaction :** ASLAM Zishan - travail de groupe (Bachelor AIS)  
+**Date :** 02/12/2026  
+**Semaine :** S3 - Support N2 et projet intégrateur  
+**Environnement :** lab.local (Proxmox) - SRV-AD .10, PC-CLIENT .20, UBUNTU-SRV .30, GLPI-SRV .40   
 
 ## Objectif
 
