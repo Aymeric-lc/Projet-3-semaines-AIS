@@ -21,8 +21,8 @@ Constat : le compte d'installation par défaut **`glpi`** (Super-Admin, mot de p
 
 Les autres comptes sont légitimes :
 - `Administrateur` : compte Super-Admin réel, conservé
-- `Technicien` : compte métier, conservé
-- `Test` : compte de test pour les démonstrations, conservé
+- `Technicien` : compte Technician, conservé
+- `Test` : compte Self-Service, conservé
 - `glpi-system` : compte système de GLPI (inventaire natif), conservé (le désactiver casserait l'inventaire)
 
 ### Correction
