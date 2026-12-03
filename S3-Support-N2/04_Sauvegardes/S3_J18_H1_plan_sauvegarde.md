@@ -39,7 +39,7 @@ Rappel du compromis de la différentielle : chaque différentielle contient tout
 | Objectif | Valeur | Signification |
 |----------|--------|---------------|
 | RPO (Recovery Point Objective) | 24 heures | perte de données maximale acceptée : une journée (sauvegarde quotidienne) |
-| RTO (Recovery Time Objective) | 2 heures | délai maximal pour remettre le service en route après une panne |
+| RTO (Recovery Time Objective) | 4 heures | délai maximal pour remettre le service en route après une panne |
 
 Ce sont des valeurs de laboratoire, pas des engagements de production.
 
