@@ -1,9 +1,9 @@
 # J18 H1 - Plan de sauvegarde GLPI
 
-**Rédaction :** ASLAM Zishan - travail de groupe (Bachelor AIS)
-**Date :** 03/12/2026
-**Semaine :** S3 - Support N2 et projet intégrateur
-**Environnement :** lab.local (Proxmox) - GLPI-SRV 192.168.56.40
+**Rédaction :** Travail de groupe (Bachelor AIS)  
+**Date :** 03/12/2026  
+**Semaine :** S3 - Support N2 et projet intégrateur  
+**Environnement :** lab.local (Proxmox) - GLPI-SRV 192.168.56.40  
 
 ## Objectif
 
