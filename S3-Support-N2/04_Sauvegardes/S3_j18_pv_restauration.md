@@ -72,7 +72,4 @@ Si toute la VM est perdue, on reconstruit dans l'ordre : VM (snapshot ou réinst
 
 ## Nettoyage
 
-La base de test a été supprimée après validation :
-```bash
-sudo mariadb -e "DROP DATABASE glpi_test;"
-```
+La base de test a été supprimée après validation via un rollback sur snapshot.
