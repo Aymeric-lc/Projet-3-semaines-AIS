@@ -123,7 +123,6 @@ Cette méthode sert ici à approfondir **une piste possible**, celle d'un servic
 
 ## 7. Arbre des causes — hypothèses
 
-Le schéma ci-dessous peut être affiché directement sur GitHub (Mermaid).
 
 ```mermaid
 flowchart TD
