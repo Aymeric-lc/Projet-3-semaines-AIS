@@ -148,4 +148,4 @@ Ajouter les captures **après anonymisation si nécessaire** dans `J19/H2/preuve
 
 La fiche de changement **n° 1** a été créée dans GLPI, liée au problème **n° 1** et au ticket **n° 14**. La demande d'approbation a été transmise au groupe **Administrateurs N2** ; son statut est **« En attente de validation »**.
 
-Le livrable demandé au **J19 H2 – Fiche de changement soumise à validation** est donc constitué. **Le changement technique n'est pas encore autorisé ni exécuté.** Le J19 H3 devra respecter la décision du valideur et l'accord du formateur ; en leur absence, il sera documenté comme une proposition non déployée.
+
