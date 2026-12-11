@@ -100,13 +100,4 @@ Ne pas renseigner de résultats « OK » avant l'exécution effective et la coll
 
 La traçabilité GLPI est constituée et une procédure de base de connaissances DNS a été rédigée. La séance H3 peut être justifiée par sa documentation, **mais la partie pratique « exécuter un changement autorisé » n'a pas été réalisée**. Cet écart doit être signalé explicitement au formateur.
 
-## 9. Preuves à conserver dans GitHub
-
-Déposer uniquement des captures **non sensibles**, notamment :
-
-- le changement n° 1 et ses associations avec le problème n° 1 et le ticket n° 14 ;
-- l'écran **Validations** montrant « En attente de validation » et le groupe Administrateurs N2 ;
-- la note de non-exécution **après enregistrement**, si disponible ;
-- l'article KB n° 4 créé pour la procédure DNS.
-
-Ne pas publier de secrets, mots de passe, sauvegardes AD, exports SQL ou données d'authentification.
+## 9. Preuves à conserver 
