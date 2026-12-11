@@ -1,4 +1,4 @@
-# J19 – H3 | Base de connaissances – Diagnostic et dépannage DNS (v2 pédagogique)
+# J19 – H3 | Base de connaissances – Diagnostic et dépannage DNS 
 
 **Formation :** AIS – Projet Support N1/N2 et virtualisation  
 **Date :** 11 décembre 2026  
